@@ -1,0 +1,10 @@
+{
+    "manifest_version": 3,
+    "name": "Chrome URL Utility",
+    "version": "1.0.0",
+    "description": "現在のURLを取得・加工してページを更新する",
+    "permissions": ["activeTab"],
+    "action": {
+        "default_popup": "popup.html"
+    }
+}

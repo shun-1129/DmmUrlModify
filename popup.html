@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="popup.css" />
+        <title>Chrome URL Utility</title>
+    </head>
+    <body>
+        <h3>Chrome URL Utility</h3>
+
+        <label>現在のURL</label>
+        <textarea id="originalUrl" readonly></textarea>
+
+        <label>加工後のURL</label>
+        <textarea id="processedUrl" readonly></textarea>
+
+        <button id="updateButton" disabled>ページを更新</button>
+
+        <p id="status"></p>
+
+        <script src="scripts/urlProcessor.js"></script>
+        <script src="popup.js"></script>
+    </body>
+</html>
