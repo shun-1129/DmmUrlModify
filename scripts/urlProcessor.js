@@ -5,12 +5,6 @@
  */
 function processUrl(originalUrl) {
     const url = new URL(originalUrl);
-    const originUrl = "https://book.dmm.co.jp";
-    const product = "/product/";
-
-    if (url.origin === originUrl && url.pathname.startsWith(product)) {
-        alert("このURLはDMMの書籍ページです。!!");
-    }
 
     // 削除するパラメータ
     const removeParameters = [
